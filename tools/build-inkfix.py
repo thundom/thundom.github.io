@@ -23,7 +23,7 @@ T['en'] = dict(
      ('general', 'Set it up your way', ['With the optional Gemma 4 E2B model, choose Everyday for clarity and flow or Formal for more structured writing, or turn rewriting off and keep corrections only.', 'Inkfix screens each AI suggestion for changes to details such as numbers, names and commitments.'], 'The General page of the settings', '')],
   legend=['Red: spelling', 'Yellow: grammar or word choice', 'Blue: the same thing in fewer words', 'Green: a clearer sentence', 'Purple bar in the margin: a rewrite of the whole paragraph'],
   three=[('Your text stays on your PC', 'Writing checks and generative AI run locally. No account is needed. Inkfix uses Windows accessibility interfaces to read the text near your cursor, or the text you select and right-click. <a href="privacy.html">Privacy statement</a>'),
-         ('Fast without a graphics card', 'On the processor alone, an AI correction took about 0.3 seconds. A sentence rewrite took about 2 seconds the first time and 0.6 seconds after that. Measured with short texts on an Intel Core i9-14900K. Slower PCs take longer.'),
+         ('Fast without a graphics card', 'On the processor alone, an AI correction took about 0.3 seconds. A sentence rewrite took about 2 seconds the first time and 0.6 seconds after that.'),
          ('Gives memory back', 'When you stop writing for a while, or a game starts, the AI model is unloaded. It loads again when you write.')])
 T['zh'] = dict(
   lang='zh-Hans', other='index.html', otherLabel='EN', otherTitle='English', otherCode='en', hl='en', brand='Inkfix（落笔即改）',
@@ -45,7 +45,7 @@ T['zh'] = dict(
      ('general', '按您的习惯设置', ['选装 Gemma 4 E2B 模型后，“日常”侧重清晰流畅，“正式”更注重句子结构，也可以关闭润色，只做纠错。', '每条 AI 建议都会先检查有没有改动数字、人名和承诺等细节。'], '设置的“常规”页面', '')],
   legend=['红色：拼写', '黄色：语法或用词', '蓝色：同样的意思，更少的字', '绿色：更清楚的句子', '左侧紫色竖条：整段改写'],
   three=[('文字留在您的电脑上', '写作检查和生成式 AI 都在本机运行，不需要注册账号。Inkfix 通过 Windows 辅助功能接口读取光标附近的文字，或您选中并点右键的文字。<a href="privacy.zh.html">隐私说明</a>'),
-         ('没有显卡也很快', '只用处理器，一条 AI 纠错约 0.3 秒；一句改写首次约 2 秒，之后约 0.6 秒。用短文本在 Intel Core i9-14900K 上测得，较慢的电脑需要更久。'),
+         ('没有显卡也很快', '只用处理器，一条 AI 纠错约 0.3 秒；一句改写首次约 2 秒，之后约 0.6 秒。'),
          ('用完让出内存', '一段时间不写字，或者打开游戏时，AI 模型会自动卸载，再写字时重新加载。')])
 COL = ['#e5484d', '#e5a50a', '#2f80ed', '#22a06b', '#9787c3']
 SIZE = {'try': (744, 652), 'dict': (744, 652), 'general': (744, 652)}
