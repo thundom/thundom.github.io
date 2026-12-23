@@ -51,7 +51,8 @@ COL = ['#e5484d', '#e5a50a', '#2f80ed', '#22a06b', '#9787c3']
 SIZE = {'try': (744, 652), 'dict': (744, 652), 'general': (744, 652)}
 def pic(l, k, alt, cls='', lazy=True):
     w, h = SIZE.get(k, (960, 560))
-    return f'<img{cls} src="img/{l}-{k}.png" alt="{alt}" width="{w}" height="{h}"' + (' loading="lazy">' if lazy else '>')
+    v = '?v=2' if (l, k) == ('zh', 'general') else ''  # picture replaced on 2026-12-23
+    return f'<img{cls} src="img/{l}-{k}.png{v}" alt="{alt}" width="{w}" height="{h}"' + (' loading="lazy">' if lazy else '>')
 for l, f in (('en', 'index.html'), ('zh', 'index.zh.html')):
     t = T[l]; o = old[l]
     head = o[:o.index('</head>')]
