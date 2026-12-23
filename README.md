@@ -2,7 +2,7 @@
 
 `inkfix/` is the product site of Inkfix for Windows: https://thundom.github.io/inkfix/
 
-`inkfix/index.html` and `inkfix/index.zh.html` use the approved Microsoft Store texts; the pictures in `inkfix/img/` are the Store screenshots at 1280 × 720. Change both languages together, and keep the English pages free of Chinese.
+`tools/build-inkfix.py` writes `inkfix/index.html` and `inkfix/index.zh.html`: change the texts there, both languages together, and keep the English pages free of Chinese. The pictures in `inkfix/img/` are plain screenshots of the app with sample text, not the Microsoft Store artwork.
 
 The earlier address, https://thundom.github.io/inkfix-site/, forwards here. Its privacy pages stay complete, because released versions of the app link to them: change the privacy statement in both repositories.
 
