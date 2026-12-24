@@ -42,9 +42,20 @@ h1,h2,h3{line-height:1.25;letter-spacing:-.012em;font-weight:600}
 .dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#c3cbd3;cursor:pointer}
 .dots button[aria-current="true"]{background:var(--action)}
 .toggle{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:6px;width:30px;height:24px;font-size:.6rem;letter-spacing:-.1em;cursor:pointer;padding:0}
+/* The two AI models */
+.plans{padding:4.5rem 0 0}
+.compare{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:1.8rem 0 1.1rem;table-layout:fixed}
+.compare th,.compare td{text-align:left;vertical-align:top;padding:.8rem 1.4rem;border-top:1px solid var(--line);color:var(--text);font-weight:400}
+.compare thead th,.compare thead td{border-top:0;padding:1.4rem}
+.compare thead th b{display:block;font-size:1.45rem;color:var(--ink);line-height:1.25}
+.compare thead th span{display:block;margin-top:.3rem}
+.compare tr>:first-child{width:28%;color:var(--ink);font-weight:600}
+.compare tr>:nth-child(3){background:var(--panel)}
+.yes{color:#1c8a5a;font-weight:700}
+.no{color:var(--muted)}
 /* Features */
 .features{padding:4.5rem 0 0}
-.features>h2,.specs h2{font-size:1.75rem;margin:0 0 .5rem}
+.features>h2,.specs h2,.plans h2{font-size:1.75rem;margin:0 0 .5rem}
 .sub{color:var(--muted);margin:0;max-width:46rem}
 .feature{display:grid;grid-template-columns:1fr 1.45fr;gap:3.25rem;align-items:center;padding:3.25rem 0;border-bottom:1px solid var(--line)}
 .feature:last-child{border-bottom:0}
@@ -79,6 +90,9 @@ footer p{margin:.4rem 0}
   .feature,.feature.flip{grid-template-columns:1fr;gap:1.4rem;padding:2.25rem 0}
   .feature.flip>div{order:0}
   .pair{grid-template-columns:1fr}
+  .plans{padding-top:3rem}
+  .compare th,.compare td,.compare thead th,.compare thead td{padding:.7rem .7rem;font-size:.93rem;hyphens:auto}
+  .compare thead th b{font-size:1.15rem}
   .pair>div{border-left:0;border-top:1px solid var(--line)}
   .pair>div:first-child{border-top:0}
   .specs dl{grid-template-columns:1fr}

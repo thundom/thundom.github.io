@@ -11,16 +11,16 @@
 <meta property="og:title" content="Inkfix（落笔即改）：在 Windows 里边写边检查英文">
 <meta property="og:description" content="写作检查和选装的生成式 AI 都在您自己的电脑上运行，不需要显卡。">
 <meta property="og:image" content="https://thundom.github.io/inkfix/img/zh-spell.png">
-<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="site.css?v=5">
 <script>(function(){var k='inkfix-lang';document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)try{localStorage.setItem(k,a.getAttribute('data-lang'))}catch(_){}});})();</script>
 </head>
 <body class="zh">
-<header class="bar"><nav class="top"><span class="brand"><img src="img/icon.png" alt="" width="28" height="28">Inkfix（落笔即改）</span><a class="sect" href="#features">功能</a><a class="sect" href="#requirements">配置要求</a><a class="sect" href="privacy.zh.html">隐私</a><a class="lang" href="index.html" hreflang="en" data-lang="en" title="English">EN</a></nav></header>
+<header class="bar"><nav class="top"><span class="brand"><img src="img/icon.png" alt="" width="28" height="28">Inkfix（落笔即改）</span><a class="sect" href="#features">功能</a><a class="sect" href="#requirements">配置要求</a><a class="sect" href="#models">两种 AI</a><a class="sect" href="privacy.zh.html">隐私</a><a class="lang" href="index.html" hreflang="en" data-lang="en" title="English">EN</a></nav></header>
 
 <main class="wrap">
 <section class="intro">
   <h1>在 Windows 里边写边检查英文</h1>
-  <p class="lead">哪里有错，就在哪里画线，点一下即可改好。任何文字选中后点右键，也能随时检查。选装 AI 模型后，还会建议更清楚的句子和段落。全部在您自己的电脑上完成。</p>
+  <p class="lead">哪里有错，就在哪里画线，点一下即可改好。任何文字选中后点右键，也能随时检查。还可以选装轻量版或标准版 AI，把句子改得更清楚。全部在您自己的电脑上完成。</p>
   <p class="cta"><a class="store" href="https://apps.microsoft.com/detail/9P71VJVXMJC0?hl=zh-cn">从 Microsoft Store 获取</a></p>
   <p class="facts">免费 · Windows 10（1809）或 Windows 11，64 位 · 不需要显卡 · 不需要注册账号</p>
 </section>
@@ -37,6 +37,26 @@
   <button type="button" class="nav next" aria-label="下一张">&#8250;</button>
   <div class="controls"><div class="dots"></div><button type="button" class="toggle"></button></div>
 </div>
+
+<section class="plans" id="models">
+  <h2>两种 AI，按您的电脑选</h2>
+  <p class="sub">都在您的电脑上运行，都经过我们的写作训练。首次启动时选一个，以后在设置里随时可以换。</p>
+  <table class="compare">
+    <thead><tr><td></td><th scope="col"><b>轻量版</b><span>老电脑、小内存也能用 AI</span></th><th scope="col"><b>标准版</b><span>找得更全，还能改整段</span></th></tr></thead>
+    <tbody>
+    <tr><th scope="row">适合的电脑</th><td>内存 8 GB 或以下，或处理器较旧</td><td>内存大于 8 GB</td></tr>
+    <tr><th scope="row">拼写和语法</th><td><span class="yes" role="img" aria-label="有">&#10003;</span></td><td><span class="yes" role="img" aria-label="有">&#10003;</span> 找出的错误更多</td></tr>
+    <tr><th scope="row">单句润色</th><td><span class="yes" role="img" aria-label="有">&#10003;</span></td><td><span class="yes" role="img" aria-label="有">&#10003;</span></td></tr>
+    <tr><th scope="row">整段改写</th><td><span class="no" role="img" aria-label="没有">&ndash;</span></td><td><span class="yes" role="img" aria-label="有">&#10003;</span></td></tr>
+    <tr><th scope="row">段落检查进度线</th><td><span class="no" role="img" aria-label="没有">&ndash;</span></td><td><span class="yes" role="img" aria-label="有">&#10003;</span></td></tr>
+    <tr><th scope="row">一条 AI 纠错，不用显卡</th><td>约 0.8 秒</td><td>约 1.6 秒</td></tr>
+    <tr><th scope="row">下载大小</th><td>0.8 GB</td><td>3.4 GB</td></tr>
+    <tr><th scope="row">工作时占用内存</th><td>约 1.5 GB</td><td>约 3 GB</td></tr>
+    <tr><th scope="row">模型</th><td>Gemma 3 1B + 自训适配器</td><td>Gemma 4 E2B + 自训适配器</td></tr>
+    </tbody>
+  </table>
+  <p class="sub">不确定选哪个？Inkfix 会按您的电脑推荐。两个都不装，基础的拼写和语法检查也能用。速度按 2018 年六核办公电脑的水平模拟实测。轻量版随 Microsoft Store 的下一次更新推出。</p>
+</section>
 
 <section class="features" id="features">
 <h2>功能</h2>
@@ -67,7 +87,7 @@
   <div>
     <h3>通读一整篇</h3>
     <p>把邮件或报告粘贴到<b>“试一试”</b>，逐条查看建议，只采用您认可的。</p>
-    <p>一段写完后，Inkfix 还可以给出整段更通顺的写法。</p>
+    <p>一段写完后，标准版还可以给出整段更通顺的写法。</p>
   </div>
   <img class="shot" src="img/zh-try.png" alt="“试一试”页面和建议列表" width="744" height="652" loading="lazy">
 </article>
@@ -82,16 +102,16 @@
 <article class="feature">
   <div>
     <h3>按您的习惯设置</h3>
-    <p>选装 Gemma 4 E2B 模型后，“日常”侧重清晰流畅，“正式”更注重句子结构，也可以关闭润色，只做纠错。</p>
+    <p>选装 AI 模型后，“日常”侧重清晰流畅，“正式”更注重句子结构，也可以关闭润色，只做纠错。</p>
     <p>每条 AI 建议都会先检查有没有改动数字、人名和承诺等细节。</p>
   </div>
-  <img class="shot" src="img/zh-general.png?v=2" alt="设置的“常规”页面" width="744" height="652" loading="lazy">
+  <img class="shot" src="img/zh-general.png?v=3" alt="设置的“常规”页面" width="744" height="652" loading="lazy">
 </article>
 </section>
 
 <section class="pair">
   <div><h3>文字留在您的电脑上</h3><p>写作检查和生成式 AI 都在本机运行，不需要注册账号。Inkfix 通过 Windows 辅助功能接口读取光标附近的文字，或您选中并点右键的文字。<a href="privacy.zh.html">隐私说明</a></p></div>
-  <div><h3>没有显卡也很快</h3><p>只用处理器，一条 AI 纠错约 0.3 秒；一句改写首次约 2 秒，之后约 0.6 秒。</p></div>
+  <div><h3>没有显卡也很快</h3><p>两种 AI 模型都只用处理器就能运行。老电脑上轻量版反应更快；有合适的显卡，两种都会更快。</p></div>
   <div><h3>用完让出内存</h3><p>一段时间不写字，或者打开游戏时，AI 模型会自动卸载，再写字时重新加载。</p></div>
 </section>
 
@@ -100,7 +120,7 @@
   <dl>
     <dt>Windows</dt><dd>Windows 10 1809 版或更新版本，或 Windows 11。64 位（x64）。</dd>
     <dt>基础检查</dt><dd>实测占用不到 250 MB 内存，不到一秒出现提示。</dd>
-    <dt>选装的 AI 模型</dt><dd>内存 8 GB 或以上的电脑可以使用。占约 3.4 GB 硬盘空间，加载后占约 3.5 GB 内存。只用处理器就能运行，有合适的显卡会更快。</dd>
+    <dt>选装的 AI 模型</dt><dd>轻量版占 0.8 GB 硬盘空间，适合内存 8 GB 或以下的电脑；标准版占 3.4 GB，适合内存大于 8 GB 的电脑。两种都只用处理器就能运行。<a href="#models">看对比</a></dd>
     <dt>在哪里可以用</dt><dd>许多 Windows 编辑框，包括 Word、记事本，以及 Edge 和 Chrome 里的输入框。暂不支持 Firefox、PowerPoint 和 Excel 单元格。</dd>
     <dt>语言</dt><dd>写作检查仅针对英文。界面提供英文和简体中文。</dd>
   </dl>

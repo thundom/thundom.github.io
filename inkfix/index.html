@@ -11,16 +11,16 @@
 <meta property="og:title" content="Inkfix: check your English as you write in Windows">
 <meta property="og:description" content="Writing checks and optional generative AI that run on your own PC. No graphics card needed.">
 <meta property="og:image" content="https://thundom.github.io/inkfix/img/en-spell.png">
-<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="site.css?v=5">
 <script>(function(){var k='inkfix-lang';document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)try{localStorage.setItem(k,a.getAttribute('data-lang'))}catch(_){}});var p=null;try{p=localStorage.getItem(k)}catch(_){}var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='zh'||(!p&&/^zh/i.test(l)))location.replace('index.zh.html'+location.hash);})();</script>
 </head>
 <body>
-<header class="bar"><nav class="top"><span class="brand"><img src="img/icon.png" alt="" width="28" height="28">Inkfix</span><a class="sect" href="#features">Features</a><a class="sect" href="#requirements">Requirements</a><a class="sect" href="privacy.html">Privacy</a><a class="lang" href="index.zh.html" hreflang="zh-Hans" data-lang="zh" title="Simplified Chinese">CN</a></nav></header>
+<header class="bar"><nav class="top"><span class="brand"><img src="img/icon.png" alt="" width="28" height="28">Inkfix</span><a class="sect" href="#features">Features</a><a class="sect" href="#requirements">Requirements</a><a class="sect" href="#models">Two AI models</a><a class="sect" href="privacy.html">Privacy</a><a class="lang" href="index.zh.html" hreflang="zh-Hans" data-lang="zh" title="Simplified Chinese">CN</a></nav></header>
 
 <main class="wrap">
 <section class="intro">
   <h1>Check your English as you write in Windows</h1>
-  <p class="lead">Inkfix underlines mistakes where you type and fixes them with one click. Select any text and right-click to check it. An optional AI model suggests clearer sentences and paragraphs. Everything runs on your own PC.</p>
+  <p class="lead">Inkfix underlines mistakes where you type and fixes them with one click. Select any text and right-click to check it. Two optional AI models, Light and Standard, suggest clearer wording. Everything runs on your own PC.</p>
   <p class="cta"><a class="store" href="https://apps.microsoft.com/detail/9P71VJVXMJC0?hl=en-us">Get it from Microsoft Store</a></p>
   <p class="facts">Free · Windows 10 (1809) or Windows 11, 64-bit · No graphics card needed · No account</p>
 </section>
@@ -37,6 +37,26 @@
   <button type="button" class="nav next" aria-label="Next picture">&#8250;</button>
   <div class="controls"><div class="dots"></div><button type="button" class="toggle"></button></div>
 </div>
+
+<section class="plans" id="models">
+  <h2>Two AI models. Pick the one that fits your PC.</h2>
+  <p class="sub">Both run on your PC, and we trained both for writing. Choose at the first start, and switch in the settings at any time.</p>
+  <table class="compare">
+    <thead><tr><td></td><th scope="col"><b>Light</b><span>AI for smaller and older PCs</span></th><th scope="col"><b>Standard</b><span>Finds more, and rewrites whole paragraphs</span></th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Best for</th><td>8 GB of memory or less, or an older processor</td><td>More than 8 GB of memory</td></tr>
+    <tr><th scope="row">Spelling and grammar</th><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span> Finds more mistakes</td></tr>
+    <tr><th scope="row">Clearer sentences</th><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td></tr>
+    <tr><th scope="row">Whole-paragraph rewrites</th><td><span class="no" role="img" aria-label="No">&ndash;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td></tr>
+    <tr><th scope="row">Line that shows what is checked</th><td><span class="no" role="img" aria-label="No">&ndash;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td></tr>
+    <tr><th scope="row">AI correction, no graphics card</th><td>About 0.8 seconds</td><td>About 1.6 seconds</td></tr>
+    <tr><th scope="row">Download</th><td>0.8 GB</td><td>3.4 GB</td></tr>
+    <tr><th scope="row">Memory while working</th><td>About 1.5 GB</td><td>About 3 GB</td></tr>
+    <tr><th scope="row">Model</th><td>Gemma 3 1B with our adapter</td><td>Gemma 4 E2B with our adapter</td></tr>
+    </tbody>
+  </table>
+  <p class="sub">Not sure? Inkfix recommends one for your PC. Basic spelling and grammar checks work without either. Times are from a simulated six-core office PC of 2018. The Light model arrives with the next update in Microsoft Store.</p>
+</section>
 
 <section class="features" id="features">
 <h2>Features</h2>
@@ -67,7 +87,7 @@
   <div>
     <h3>Go through a whole text</h3>
     <p>Paste an email or a report into <b>Try it</b>, step through the suggestions, apply the ones you like and leave the rest.</p>
-    <p>When a paragraph is finished, Inkfix can also offer a smoother version of all of it.</p>
+    <p>When a paragraph is finished, the Standard model can also offer a smoother version of all of it.</p>
   </div>
   <img class="shot" src="img/en-try.png" alt="The Try it page with a list of suggestions" width="744" height="652" loading="lazy">
 </article>
@@ -82,16 +102,16 @@
 <article class="feature">
   <div>
     <h3>Set it up your way</h3>
-    <p>With the optional Gemma 4 E2B model, choose Everyday for clarity and flow or Formal for more structured writing, or turn rewriting off and keep corrections only.</p>
+    <p>With an AI model installed, choose Everyday for clarity and flow or Formal for more structured writing, or turn rewriting off and keep corrections only.</p>
     <p>Inkfix screens each AI suggestion for changes to details such as numbers, names and commitments.</p>
   </div>
-  <img class="shot" src="img/en-general.png" alt="The General page of the settings" width="744" height="652" loading="lazy">
+  <img class="shot" src="img/en-general.png?v=3" alt="The General page of the settings" width="744" height="652" loading="lazy">
 </article>
 </section>
 
 <section class="pair">
   <div><h3>Your text stays on your PC</h3><p>Writing checks and generative AI run locally. No account is needed. Inkfix uses Windows accessibility interfaces to read the text near your cursor, or the text you select and right-click. <a href="privacy.html">Privacy statement</a></p></div>
-  <div><h3>Fast without a graphics card</h3><p>On the processor alone, an AI correction took about 0.3 seconds. A sentence rewrite took about 2 seconds the first time and 0.6 seconds after that.</p></div>
+  <div><h3>Fast without a graphics card</h3><p>Both AI models run on the processor alone. Light answers sooner on an older PC, and a suitable graphics card makes both faster.</p></div>
   <div><h3>Gives memory back</h3><p>When you stop writing for a while, or a game starts, the AI model is unloaded. It loads again when you write.</p></div>
 </section>
 
@@ -100,7 +120,7 @@
   <dl>
     <dt>Windows</dt><dd>Windows 10 version 1809 or later, or Windows 11. 64-bit (x64).</dd>
     <dt>Basic checks</dt><dd>Under 250 MB of memory in our tests. Marks appear in under a second.</dd>
-    <dt>Optional AI model</dt><dd>Offered on PCs with 8 GB of memory or more. About 3.4 GB of disk space, about 3.5 GB of memory while loaded. Works on the processor alone; a suitable graphics card makes it faster.</dd>
+    <dt>Optional AI model</dt><dd>Light: 0.8 GB of disk space, for PCs with 8 GB of memory or less. Standard: 3.4 GB of disk space, for PCs with more than 8 GB. Both work on the processor alone. <a href="#models">Compare the two</a></dd>
     <dt>Where it works</dt><dd>Many Windows text boxes, including Word, Notepad, and text boxes in Edge and Chrome. Firefox, PowerPoint and Excel cells are not supported yet.</dd>
     <dt>Languages</dt><dd>Writing help is for English. The interface is in English or Simplified Chinese.</dd>
   </dl>
