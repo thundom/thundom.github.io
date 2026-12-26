@@ -6,6 +6,6 @@
 
 The earlier address, https://thundom.github.io/inkfix-site/, forwards here. Its privacy pages stay complete, because released versions of the app link to them: change the privacy statement in both repositories.
 
-`Simple-PDF-reader/` keeps the earlier address of Navo PDF Reader & Editor working: https://thundom.github.io/Simple-PDF-reader/ forwards to https://thundom.github.io/pdf-reader-editor-navo/ (repository `pdf-reader-editor-navo`). Its privacy page stays complete, because released versions and the Microsoft Store link to it: change the privacy statement in both repositories. Never create a repository named `Simple-PDF-reader` again, or these pages and the forwarded downloads stop working.
+`navopdf/` is the homepage of Navo PDF Reader & Editor: https://thundom.github.io/navopdf/. `Simple-PDF-reader/` keeps its earlier address working: it forwards there, and its privacy page stays complete, because released versions and the Microsoft Store link to it. Both folders are written by the publishing script in the private source repository of the app. Never create a repository named `Simple-PDF-reader` or `navopdf`, or these pages stop working.
 
-Inkfix itself is not open source and is not in this repository.
+The programs themselves are not open source and are not in this repository.
